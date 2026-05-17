@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useState } from "react";
 import type { AuthTab } from "@/hooks/useAuthTabs";
 import { authService } from "@/services/authService";
 import { authStorage } from "@/utils/authStorage";
@@ -28,10 +28,10 @@ export const useAuthForm = (activeTab: AuthTab) => {
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  useEffect(() => {
+  const resetForm = useCallback(() => {
     setForm(initialFormState);
     setError(null);
-  }, [activeTab]);
+  }, []);
 
   const updateField = useCallback(
     (field: AuthFormField) => (value: string) => {
@@ -87,6 +87,7 @@ export const useAuthForm = (activeTab: AuthTab) => {
     form,
     isLoading,
     error,
+    resetForm,
     updateField,
     toggleKeepAuthenticated,
     handleSubmit,

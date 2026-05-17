@@ -24,7 +24,7 @@ const parseAuthError = async (
     if (error instanceof Error && error.message !== fallbackMessage) {
       throw error;
     }
-    throw new Error(fallbackMessage);
+    throw new Error(fallbackMessage, { cause: error });
   }
 };
 

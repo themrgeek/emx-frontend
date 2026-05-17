@@ -1,4 +1,5 @@
 type InputFieldProps = {
+  id: string;
   label: string;
   placeholder: string;
   type?: string;
@@ -7,6 +8,7 @@ type InputFieldProps = {
 };
 
 const InputField = ({
+  id,
   label,
   placeholder,
   type = "text",
@@ -15,10 +17,14 @@ const InputField = ({
 }: InputFieldProps) => {
   return (
     <div className="flex flex-col gap-2">
-      <label className="text-xs font-semibold tracking-wider text-[var(--color-text-muted)]">
+      <label
+        htmlFor={id}
+        className="text-xs font-semibold tracking-wider text-[var(--color-text-muted)]"
+      >
         {label}
       </label>
       <input
+        id={id}
         type={type}
         placeholder={placeholder}
         value={value}

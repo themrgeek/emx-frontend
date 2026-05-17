@@ -17,6 +17,7 @@ const AuthCard = () => {
     form,
     isLoading,
     error,
+    resetForm,
     updateField,
     toggleKeepAuthenticated,
     handleSubmit,
@@ -26,13 +27,14 @@ const AuthCard = () => {
 
   const handleTabChange = useCallback(
     (tab: AuthTab) => {
+      resetForm();
       if (tab === "login") {
         selectLogin();
         return;
       }
       selectSignup();
     },
-    [selectLogin, selectSignup],
+    [resetForm, selectLogin, selectSignup],
   );
 
   const handleFormSubmit = useCallback(
@@ -68,6 +70,7 @@ const AuthCard = () => {
       <form className="flex flex-col gap-4" onSubmit={handleFormSubmit}>
         <div className={styles["auth-card__field-email"]}>
           <InputField
+            id="auth-email"
             label="EMAIL OR USERNAME"
             placeholder="name@glacier.io"
             value={form.emailOrUsername}
@@ -77,6 +80,7 @@ const AuthCard = () => {
 
         <div className={styles["auth-card__field-password"]}>
           <InputField
+            id="auth-password"
             label="PASSWORD"
             type="password"
             placeholder="•••••••"
@@ -88,6 +92,7 @@ const AuthCard = () => {
         {!isLogin ? (
           <div className={styles["auth-card__field-confirm"]}>
             <InputField
+              id="auth-confirm-password"
               label="CONFIRM PASSWORD"
               type="password"
               placeholder="•••••••"
