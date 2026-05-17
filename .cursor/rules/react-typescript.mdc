@@ -1,0 +1,47 @@
+---
+alwaysApply: true
+---
+
+# React + TypeScript Rules
+
+## Component Standards
+
+- Always use functional components
+- Always use TypeScript (no `any`)
+- Use explicit prop types with `type` or `interface`
+- Prefer `type` over `interface` unless extending
+
+## Naming
+
+- Components: PascalCase (AuthCard.tsx)
+- Hooks: camelCase starting with "use"
+- Variables: camelCase
+- Constants: UPPER_SNAKE_CASE
+
+## Hooks
+
+- Always destructure hooks at top
+- Never call hooks conditionally
+- Keep hooks at top level
+
+## State
+
+- Use `useState` for local UI state
+- Use `useReducer` for complex state
+- Avoid unnecessary state
+
+## Props
+
+- Destructure props in function signature
+- Avoid prop drilling → use context when needed
+
+## Files
+
+- One component per file
+- Default export for components
+
+## Strict Rules
+
+- No inline functions in JSX if avoidable
+- No console.logs in production
+- No unused variables

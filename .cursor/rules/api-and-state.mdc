@@ -1,0 +1,42 @@
+---
+alwaysApply: true
+---
+
+# API & State Management Rules
+
+## API Calls
+
+- Never call APIs directly in components
+- Use `services/` layer
+
+## Example
+
+services/authService.ts
+
+## State Types
+
+- Local → useState
+- Shared → Context API
+- Complex → useReducer or external libs
+
+## Async Handling
+
+- Always handle:
+  - loading
+  - error
+  - success
+
+## Error Handling
+
+- No silent failures
+- Always show user feedback
+
+## Tokens
+
+- Store JWT in:
+  - memory (preferred)
+  - or localStorage (if needed)
+
+## Security
+
+- Never expose secrets in frontend

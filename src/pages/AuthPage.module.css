@@ -1,0 +1,40 @@
+.auth-page {
+  position: relative;
+  background-color: var(--color-bg);
+}
+
+.auth-page::before {
+  content: "";
+  position: absolute;
+  top: 1.5rem;
+  left: 1.5rem;
+  z-index: 1;
+  width: 5.5rem;
+  height: 2rem;
+  background-image: url("../assets/logo.png");
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: contain;
+}
+
+@media (min-width: 768px) {
+  .auth-page {
+    padding: 2rem;
+  }
+
+  .auth-page::before {
+    top: 2rem;
+    left: 2rem;
+    width: 6.5rem;
+    height: 2.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-page::before {
+    top: 1.25rem;
+    left: 1.25rem;
+    width: 4.5rem;
+    height: 1.75rem;
+  }
+}

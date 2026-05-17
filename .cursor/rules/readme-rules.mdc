@@ -1,0 +1,24 @@
+---
+alwaysApply: true
+---
+
+---
+
+## 4. Documentation & README Standards (`README.md`)
+
+When creating, updating, or referencing the project's root or subdirectory `README.md` files, you must strictly adhere to the following structural and stylistic layout. The documentation must accurately reflect the decoupled architecture and current codebase reality.
+
+### Mandatory Root README Structure
+
+The master `README.md` at the root of `EmX/` must contain these exact sections in order:
+
+1. **Project Header**:
+   - Clean, professional title: `# EmX — Employee Management System`
+   - A concise, single-sentence high-level pitch explaining the system's focus on secure, role-based resource access.
+2. **Architecture & Directory Matrix**:
+   - Visual directory map showcasing the complete decoupling of the frontend and backend layers:
+     ```text
+     EmX/
+     ├── emx_frontend/   # Client SPA (React, Vite, TS, Tailwind, shadcn/ui)
+     └── emx_backend/    # Server API (Node.js, Express, TS, Supabase Integration)
+     ```

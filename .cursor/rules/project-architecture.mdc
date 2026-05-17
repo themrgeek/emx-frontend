@@ -1,0 +1,33 @@
+---
+alwaysApply: true
+---
+
+# Project Architecture Rules
+
+## Folder Structure: You should maintain the existing directory structure
+
+## Principles
+
+- Keep components small and reusable
+- Separate UI from logic
+- Pages should only compose components
+
+## Component Design
+
+- Dumb components (UI only)
+- Smart components (logic + API)
+
+## Reusability
+
+- Extract reusable UI into `src/components/reusables`
+- Extract logic into `src/hooks/`
+
+## Imports
+
+- Use absolute imports if configured
+- Avoid deep relative paths like ../../../
+
+## File Size
+
+- Max 200-300 lines per file
+- Split if too large

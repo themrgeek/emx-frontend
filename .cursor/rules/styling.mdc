@@ -1,0 +1,51 @@
+---
+alwaysApply: true
+---
+
+# Styling Rules
+
+## General
+
+- Use CSS modules or scoped styles
+- Mostly use tailwind-css and only for media queries, use traditional css
+- Avoid global CSS pollution
+- Keep styles close to components
+
+## Naming
+
+- Use BEM or structured naming
+- Example: auth-card\_\_title
+
+## Layout
+
+- Use Flexbox first
+- Use Grid when necessary
+
+## Spacing
+
+- Use consistent spacing scale (8px system)
+
+## Colors
+
+- Use variables (CSS variables or theme)
+- No hardcoded random colors
+
+## Responsiveness
+
+- Mobile-first approach
+- Use breakpoints consistently
+- Avoid fixed widths (prefer %, rem, flex)
+- Test on multiple screen sizes
+- Use responsive units (rem, %, vw, vh)
+- Avoid overflow issues
+- Prioritize touch-friendly UI (min 44px targets)
+
+## Animations
+
+- Use `transition` for simple animations
+- Avoid heavy animations
+
+## Strict Rules
+
+- No inline styles unless dynamic
+- No !important

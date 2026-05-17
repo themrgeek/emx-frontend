@@ -1,0 +1,207 @@
+.auth-card {
+  margin: 0 auto;
+  max-width: 26rem;
+  padding: 2.5rem 2rem;
+  border-radius: 1.25rem;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.35);
+}
+
+.auth-card [role="tablist"] {
+  display: flex;
+  gap: 0;
+  margin: 0 -0.5rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.auth-card [role="tab"] {
+  flex: 1;
+  padding-bottom: 0.875rem;
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  border-bottom-width: 2px;
+}
+
+.auth-card header {
+  margin-top: 2rem;
+  margin-bottom: 1.75rem;
+  text-align: center;
+}
+
+.auth-card__title {
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+}
+
+.auth-card header p {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+
+.auth-card form {
+  gap: 1.25rem;
+}
+
+.auth-card form > div > label,
+.auth-card__field-email label,
+.auth-card__field-password label,
+.auth-card__field-confirm label {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--color-text-muted);
+}
+
+.auth-card__field-email input {
+  padding-left: 2.75rem;
+  background-color: #ffffff;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none'%3E%3Ctext x='12' y='17' text-anchor='middle' font-size='16' font-weight='600' fill='%239ca3af' font-family='system-ui,sans-serif'%3E@%3C/text%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: 0.875rem center;
+  background-size: 1.125rem;
+}
+
+.auth-card__field-password input,
+.auth-card__field-confirm input {
+  padding-left: 2.75rem;
+  background-color: #ffffff;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%239ca3af' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='11' width='18' height='11' rx='2' ry='2'/%3E%3Cpath d='M7 11V7a5 5 0 0 1 10 0v4'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: 0.875rem center;
+  background-size: 1.125rem;
+}
+
+.auth-card form input[type="text"],
+.auth-card form input[type="password"] {
+  min-height: 2.75rem;
+  border: none;
+  border-radius: 0.625rem;
+  color: var(--color-input-text);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+.auth-card form input[type="text"]::placeholder,
+.auth-card form input[type="password"]::placeholder {
+  color: var(--color-input-placeholder);
+}
+
+.auth-card form input[type="text"]:focus,
+.auth-card form input[type="password"]:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 0;
+  border-color: transparent;
+}
+
+.auth-card__actions {
+  margin-top: 0.25rem;
+}
+
+.auth-card__actions label {
+  font-size: 0.8125rem;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+  color: var(--color-text-muted);
+}
+
+.auth-card__actions input[type="checkbox"] {
+  width: 1rem;
+  height: 1rem;
+  appearance: none;
+  border: 1px solid var(--color-text-muted);
+  border-radius: 50%;
+  background-color: transparent;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.auth-card__actions input[type="checkbox"]:checked {
+  border-color: var(--color-accent);
+  background-color: var(--color-accent);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 24 24' fill='none' stroke='%230a0e14' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 0.625rem;
+}
+
+.auth-card--login .auth-card__actions button {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.auth-card--signup .auth-card__actions {
+  justify-content: flex-start;
+}
+
+.auth-card form > button[type="submit"] {
+  margin-top: 0.5rem;
+  min-height: 2.75rem;
+  border-radius: 0.625rem;
+  background-color: var(--color-accent);
+  color: var(--color-primary-btn-text);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  box-shadow: 0 0 24px rgba(125, 211, 252, 0.35);
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.auth-card form > button[type="submit"]:hover:not(:disabled) {
+  background-color: var(--color-accent-hover);
+  box-shadow: 0 0 28px rgba(125, 211, 252, 0.45);
+}
+
+.auth-card > div:nth-of-type(2) {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.auth-card > div:nth-of-type(2) span:nth-child(2) {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--color-text-muted);
+}
+
+.auth-card > div:last-child {
+  gap: 0.75rem;
+}
+
+.auth-card > div:last-child button {
+  min-height: 2.75rem;
+  border-radius: 0.625rem;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-social-bg);
+  color: var(--color-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.auth-card > div:last-child button:hover {
+  border-color: var(--color-accent);
+  background-color: #151b24;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 1.75rem 1.25rem;
+    border-radius: 1rem;
+  }
+
+  .auth-card__title {
+    font-size: 1.375rem;
+  }
+
+  .auth-card [role="tab"] {
+    font-size: 0.6875rem;
+  }
+}

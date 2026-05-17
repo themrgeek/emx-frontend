@@ -1,0 +1,43 @@
+---
+alwaysApply: true
+---
+
+# Code Quality Rules
+
+## Clean Code
+
+- Write self-explanatory code
+- Avoid comments unless necessary
+- Prefer readable over clever
+
+## Functions
+
+- Keep functions small
+- One responsibility per function
+
+## DRY
+
+- Do not repeat code
+- Extract reusable logic
+
+## Error Handling
+
+- Always handle edge cases
+- Never assume data exists
+
+## Logging
+
+- Remove console logs before production
+
+## Formatting
+
+- Use consistent formatting (Prettier)
+
+## Performance
+
+- Avoid unnecessary re-renders
+- Use memoization when needed
+
+## Testing (optional but recommended)
+
+- Write tests for critical logic

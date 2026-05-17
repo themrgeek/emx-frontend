@@ -1,0 +1,14 @@
+---
+alwaysApply: true
+---
+
+# AI Behavior Rules
+
+- Always write production-ready code
+- Never generate incomplete code
+- Avoid placeholders like "TODO"
+- Prefer clean, modular solutions
+- Follow project architecture strictly
+- Do not overcomplicate solutions
+- Avoid unnecessary libraries
+- Optimize for readability and maintainability
